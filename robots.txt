@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ci.jingnan.net/sitemap.xml
